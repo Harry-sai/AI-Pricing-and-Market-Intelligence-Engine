@@ -54,6 +54,8 @@ Process:
 2. The system constructs a structured pricing prompt.
 3. The model generates a completion containing a price.
 4. The numeric value is extracted and returned as a float.
+5. Deals agent than scraps the deals from maketplace website.
+6. Discounted prices is notified to uses mobile phone bya push notification.
 
 This enables **text → price prediction**.
 
@@ -81,6 +83,7 @@ The framework:
 * Initializes agents from the `agents/` directory
 * Runs planning or deal-evaluation logic
 * Connects pricing inference with higher-level reasoning
+* Notify users for best deals 
 
 This is where experimentation with autonomous decision logic happens.
 
