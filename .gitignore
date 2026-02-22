@@ -1,0 +1,11 @@
+*.ipynb
+*.pth
+
+__pycache__/
+.ipynb_checkpoints/
+
+memory.json
+
+products_vectorstore/*
+
+community_contributions/*
